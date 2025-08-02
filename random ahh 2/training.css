@@ -1,0 +1,31 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.bg{
+   background-color: rgb(59, 9, 123); 
+}
+h1{
+    color: rgb(185, 126, 241);
+}
+h2{
+    color: rgb(185, 110, 255);
+}
+li a{
+    color: aqua;
+  font-size: 50px;
+ padding-left: 40%;
+ padding-right: 50%;}
+ button{
+   background-color: rgb(193, 193, 243);
+   position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px; 
+
+ }
+

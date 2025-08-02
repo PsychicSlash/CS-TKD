@@ -1,0 +1,89 @@
+*{
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+.navclass{
+ background-color: rgb(49, 10, 87);
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+ padding-right: 15px;
+ padding-left: 15px;
+ 
+
+}
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: rgb(255, 255, 255);
+    font-size: 100;
+font-weight: 500;
+margin-right: 25px;
+}
+.logo a{
+    font-size:35px;
+    font-weight: bolder;
+    color: rgb(199, 171, 199)
+    
+}
+.li1:hover{
+    background-color: rgb(158, 7, 158);
+    transition: 0.75s;
+    padding-right: 10px;
+   border-radius: 7px;
+}
+.li2:hover{
+    background-color: rgb(158, 7, 158);
+    transition: 0.75s;
+    padding-right: 10px;
+    border-radius: 7px;
+}
+.li3:hover{
+  background-color: rgb(158, 7, 158);
+    transition: 0.75s;
+    padding-right: 10px;
+    border-radius: 7px;
+}
+button{
+    background-color: rgba(0, 255, 221, 0.658);
+    margin: left;
+    padding: 7px;
+    border-radius: 7px;
+    width: 90px;
+ 
+}
+button:hover{
+    font-size: medium;
+
+    transition: 1s;
+}
+button a{
+    color: black;
+    font-weight: bolder;
+}
+.logo a:hover{
+background-color: rgb(39, 29, 179);
+    transition: 2s;
+border-radius: 10px;
+}
+img{
+    opacity: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer{
+   font-weight: bolder;
+   font-size: larger;
+}
+
+
+
+
